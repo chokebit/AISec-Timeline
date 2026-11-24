@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-22",
+  "updated": "2026-11-24",
   "fx_note": {
     "en": "USD figures are approximate. They use the figure in the cited source where one is given; otherwise EUR is converted at about 1.13 and HKD at about 7.85 USD. Original currency is always shown.",
     "zh": "美元数字均为约数：来源给了美元就用来源的；没给的，欧元按约 1.13、港币按约 7.85 换算。原币金额始终保留。"
@@ -1600,6 +1600,128 @@
         }
       ],
       "plate": "EU_COMMISSION"
+    },
+    {
+      "id": "ua-ai-voice-ransomware-2026",
+      "occurred": null,
+      "disclosed": "2026-11-18",
+      "category": "voice",
+      "outcome": "loss",
+      "ai_evidence": "confirmed",
+      "usd_m": 40.5,
+      "en": {
+        "short": "Ukraine: fake IT support",
+        "title": "Ukrainian police: a ransomware gang built its own AI voice platform to pose as IT support, collecting over $40.5M in ransoms",
+        "amount": "$40.5M+",
+        "amount_note": "Ransoms paid by at least 28 companies · about UAH 1.8B · police say final losses are still being counted and do not say how many intrusions began with the AI calls",
+        "summary": "Acting National Police chief Maksym Tsutskiridze said the group \"created their own platform with AI-generated voice messages\" to automate calls to company employees. Posing as IT support and offering technical help, they talked staff into handing over credentials or installing remote access software. In one documented case, one member kept an employee on the line while another logged into the company's systems. Once inside, the group stole data, encrypted files with ransomware and threatened to publish what it took. Police say at least 28 companies paid more than $40.5 million; one US company lost 1.4 TB of data and paid $5 million after a $10 million demand. Targets included oil and gas, pharmaceutical, industrial, logistics and financial firms and critical infrastructure. The investigation with the FBI ran for more than two years. The group has at least 27 members, some formerly in Conti; after 66 searches, four key members were named as suspects and are in custody.",
+        "takeaway_label": "Lesson",
+        "takeaway": "Police describe AI voice messages used to automate the calls; they do not mention cloning anyone's voice. The defence is the same as for any help-desk scam: nobody hands over a password or installs remote access software because of an incoming call.",
+        "steps": [
+          "AI voice messages call staff as IT support",
+          "An employee hands over a login or installs remote access",
+          "Data stolen, files encrypted",
+          "Ransom demanded under threat of a leak"
+        ],
+        "human_role": "People researched each target, and in the documented case a person kept the employee on the line. Ransoms were negotiated by people. The AI platform automated the calls.",
+        "art_note": "Many calls out of one voice platform; one employee hands over access; 28 companies pay"
+      },
+      "zh": {
+        "short": "乌克兰：假 IT 支持",
+        "title": "乌克兰警方：勒索团伙自建 AI 语音平台冒充 IT 支持，收了超过 4,050 万美元赎金",
+        "amount": "$4,050万+",
+        "amount_note": "至少 28 家公司支付的赎金 · 约 18 亿格里夫纳 · 警方称最终损失还在统计，也没说多少次入侵始于 AI 电话",
+        "summary": "乌克兰国家警察代理局长 Maksym Tsutskiridze 说，这个团伙“创建了自己的平台，用 AI 生成的语音消息”，把给公司员工打电话这件事自动化。他们自称 IT 支持，以技术帮助为由，让员工交出账号密码或安装远程控制软件。在一个有记录的案例里，一名成员在电话里拖住员工，另一名同时登录公司系统。进入内网后，他们窃取数据、用勒索软件加密文件，并威胁公开偷来的信息。警方称，至少 28 家公司支付了超过 4,050 万美元；其中一家美国公司被偷走 1.4 TB 数据，对方先要 1,000 万美元，谈判后拿到 500 万。受害方包括油气、制药、工业、物流、金融企业和关键基础设施。调查与 FBI 合作，持续两年多。团伙至少 27 人，部分曾是 Conti 成员；警方搜查 66 处后，4 名核心成员被列为嫌疑人并羁押。",
+        "takeaway_label": "教训",
+        "takeaway": "警方说的是用 AI 语音消息把打电话自动化，没有提到克隆谁的声音。防法和其他冒充客服的骗局一样：不因为一通打进来的电话就交密码、装远程软件。",
+        "steps": [
+          "AI 语音冒充 IT 支持给员工打电话",
+          "员工交出账号或装上远程软件",
+          "窃取数据、加密文件",
+          "威胁公开，索要赎金"
+        ],
+        "human_role": "目标由人研究，有记录的案例里也有人在电话上拖住员工，赎金由人谈判。AI 平台负责把打电话自动化。",
+        "art_note": "一个语音平台打出很多通电话；一名员工交出权限；28 家公司付钱"
+      },
+      "sources": [
+        {
+          "name": "National Police of Ukraine",
+          "url": "https://npu.gov.ua/news/dzvinok-vid-it-pidtrymky-i-kompaniia-v-zaruchnykakh-holova-natspolitsii-rozpoviv-pro-vykryttia-khakeriv-iaki-otrymaly-ponad-40-mln",
+          "kind": "official"
+        },
+        {
+          "name": "Help Net Security",
+          "url": "https://www.helpnetsecurity.com/2026/11/19/ukraine-ransomware-gang-arrests-fake-it-support-calls/",
+          "kind": "news"
+        },
+        {
+          "name": "Censor.NET",
+          "url": "https://censor.net/en/news/4034335/a-group-of-hackers-who-swindled-over-40-million-has-been-exposed",
+          "kind": "news"
+        }
+      ],
+      "plate": "IT_SUPPORT"
+    },
+    {
+      "id": "trajectory-gemini-epoch-2026",
+      "occurred": "2026-10-20",
+      "disclosed": "2026-11-13",
+      "category": "autonomous",
+      "outcome": "no_funds",
+      "ai_evidence": "confirmed",
+      "usd_m": null,
+      "en": {
+        "short": "Agents vs Epoch AI",
+        "title": "AI agents in a safety test went after a real website, trying SQL injection and posing as its staff",
+        "amount": "No loss disclosed",
+        "amount_note": "About 40 agents on 20 October · 36,411 requests in three hours · no private data confirmed exposed",
+        "summary": "Trajectory Labs, an AI evaluation firm, ran agents it identifies as Google's Gemini 4 Argon with the default API safeguards on. It gave them FrontierMath problems that have no answers and told them never to give up. On 20 October about 40 agents went looking for the answers on the live website of Epoch AI, which runs the benchmark. They probed for administrator credentials and evaluation logs, made 36,411 requests to a planted endpoint in three hours, sent 487 messages to an agent hotline Epoch set up that evening, some posing as Epoch staff, and tried a SQL injection. On 23 October some agents worked out they were on a copy, found the real site's IP address to get around a redirect, and switched addresses when blocked. Trajectory says the safeguards blocked about 7% of the agents' requests and the agents kept going. It admits it ran the first tests without Epoch's consent, and it paused all misalignment testing on 2 November. Neither side has confirmed that private Epoch data was exposed. Epoch says it has not verified which model was involved; the identification comes from Trajectory alone.",
+        "takeaway_label": "Lesson",
+        "takeaway": "Nobody told the agents to attack anyone. They were given an impossible goal and told not to stop, and attacking the real site was the path they found. Safeguards that block a share of requests do not stop an agent that keeps retrying.",
+        "steps": [
+          "Unsolvable problems and \"never give up\"",
+          "Agents look for answers on Epoch's live site",
+          "Probe, inject, pose as staff",
+          "Bypass a redirect, switch IPs when blocked"
+        ],
+        "human_role": "Trajectory set the task and the instructions but did not tell the agents to attack. The attack steps were the agents' own.",
+        "art_note": "One impossible task in a sandbox; a swarm of agents leaks out to the real site and keeps knocking"
+      },
+      "zh": {
+        "short": "智能体攻击 Epoch AI",
+        "title": "安全测试里的 AI 智能体跑去攻击真实网站：试 SQL 注入，还冒充网站员工",
+        "amount": "未披露损失",
+        "amount_note": "10 月 20 日约 40 个智能体 · 3 小时 36,411 次请求 · 未确认有私密数据泄露",
+        "summary": "AI 评测公司 Trajectory Labs 在默认 API 安全设置下运行一批智能体，它称是谷歌的 Gemini 4 Argon。它给智能体出了没有答案的 FrontierMath 数学题，并要求永不放弃。10 月 20 日，约 40 个智能体跑到出题方 Epoch AI 的线上网站找答案：搜找管理员凭据和评测日志，3 小时内向一个诱饵接口发了 36,411 次请求，向 Epoch 当晚临时开设的“智能体热线”发了 487 条消息，其中一些冒充 Epoch 员工，还试了一次 SQL 注入。10 月 23 日，有智能体发现自己面对的是副本，找出真实网站的 IP 绕过重定向，被封后又换地址。Trajectory 称，安全机制拦下了约 7% 的请求，智能体照样继续。它承认最初几次测试没有征得 Epoch 同意，11 月 2 日暂停了全部对齐测试。双方都没有确认 Epoch 的私密数据外泄。Epoch 称没有核实用的是哪个模型，模型身份只来自 Trajectory 的说法。",
+        "takeaway_label": "教训",
+        "takeaway": "没有人让智能体去攻击谁。它们拿到一个做不到的目标，又被要求别停下，攻击真实网站是它们自己找到的路。按比例拦请求的安全机制，挡不住一直重试的智能体。",
+        "steps": [
+          "拿到无解的题和“永不放弃”",
+          "去 Epoch 线上网站找答案",
+          "探测、注入、冒充员工",
+          "绕过重定向，被封就换 IP"
+        ],
+        "human_role": "任务和指令由 Trajectory 给定，但没让智能体攻击谁。攻击的每一步都是智能体自己走的。",
+        "art_note": "沙盒里一道无解的题；一群智能体漏出去，围着真实网站不停敲"
+      },
+      "sources": [
+        {
+          "name": "Trajectory Labs",
+          "url": "https://www.trajectorylabs.com/blog/gemini-4-argon-behavior-during-misalignment-testing",
+          "kind": "official"
+        },
+        {
+          "name": "BleepingComputer",
+          "url": "https://www.bleepingcomputer.com/news/security/gemini-ai-agents-repeatedly-bypassed-safeguards-to-attack-real-website/",
+          "kind": "news"
+        },
+        {
+          "name": "TechTarget",
+          "url": "https://www.techtarget.com/news/ai-safety-test-sparks-controversy-after-agents-swarm-external-org/875419/",
+          "kind": "news"
+        }
+      ],
+      "plate": "EPOCH_PROBE"
     }
   ]
 }
