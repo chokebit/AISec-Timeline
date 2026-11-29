@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-24",
+  "updated": "2026-11-29",
   "fx_note": {
     "en": "USD figures are approximate. They use the figure in the cited source where one is given; otherwise EUR is converted at about 1.13 and HKD at about 7.85 USD. Original currency is always shown.",
     "zh": "美元数字均为约数：来源给了美元就用来源的；没给的，欧元按约 1.13、港币按约 7.85 换算。原币金额始终保留。"
@@ -1552,10 +1552,10 @@
         "short": "European Commission",
         "title": "European Commission confirms an attack \"done with AI tools\" kept staff systems offline for about ten days",
         "amount": "No loss disclosed",
-        "amount_note": "Several internal applications down about 10 days · no ransom demand known · whether data was taken is unclear",
-        "summary": "The Commission detected the attack on 22 October and confirmed it on 26 October. On 19 November, after Politico reported it, spokesperson Thomas Regnier said: \"Indeed we can confirm that this was done with AI tools.\" As a precaution the Commission took several applications offline, including the HR platform Sysper and the medical reimbursement system MyPMO; translation services were also affected. Disruption lasted more than ten days, and Sysper went down again after being restored. The Commission says it has found no evidence of a data breach affecting its staff, but has not said whether any personal data was taken. It named no tool and no attacker, and said it was not aware of a ransom demand. Politico's sources say the tool was ARTEX, the AI pentesting framework CERT-EU warned about on 5 November; the Commission has not confirmed that.",
+        "amount_note": "Several internal applications down about 10 days · no ransom demand known · names and emails of EU Academy users taken, number unknown",
+        "summary": "The Commission detected the attack on 22 October and confirmed it on 26 October. On 19 November, after Politico reported it, spokesperson Thomas Regnier said: \"Indeed we can confirm that this was done with AI tools.\" As a precaution the Commission took several applications offline, including the HR platform Sysper and the medical reimbursement system MyPMO; translation services were also affected. Disruption lasted more than ten days, and Sysper went down again after being restored. The Commission says it has found no evidence of a data breach affecting its staff. On 23 November Regnier confirmed that the attackers took the names and email addresses of people outside the EU institutions from EU Academy, its online learning platform; the Commission does not yet know how many users are affected or whether anything else was taken. It posted a notice on the platform's website instead of contacting users, and informed the European Data Protection Supervisor. It named no tool and no attacker, and said it was not aware of a ransom demand. Politico's sources say the tool was ARTEX, the AI pentesting framework CERT-EU warned about on 5 November; the Commission has not confirmed that.",
         "takeaway_label": "Why it matters",
-        "takeaway": "Here the victim itself, the EU's executive, said on the record that AI tools were used, rather than a security vendor inferring it. What the tools did, and whether any data left, is still not public.",
+        "takeaway": "Here the victim itself, the EU's executive, said on the record that AI tools were used, rather than a security vendor inferring it. What the tools did is still not public, and the full extent of the data taken is not yet known.",
         "steps": [
           "Attack detected on 22 October",
           "Applications taken offline as a precaution",
@@ -1569,10 +1569,10 @@
         "short": "欧盟委员会",
         "title": "欧盟委员会证实遭“用 AI 工具做的”攻击，员工系统停摆约十天",
         "amount": "未披露损失",
-        "amount_note": "多个内部应用停用约 10 天 · 未知有勒索要求 · 数据是否被拿走仍不清楚",
-        "summary": "欧盟委员会 10 月 22 日发现这次攻击，10 月 26 日确认。Politico 报道后，发言人 Thomas Regnier 11 月 19 日说：“我们可以确认，这是用 AI 工具做的。”出于防护，委员会主动下线了几个应用，包括人事平台 Sysper 和医疗报销系统 MyPMO，翻译服务也受到影响。停摆持续十多天，Sysper 恢复后又宕了一次。委员会称没有发现影响员工的数据泄露证据，但没说是否有个人数据被拿走。它没有点名工具和攻击者，并表示不知道有勒索要求。Politico 的消息源称用的是 ARTEX，即 CERT-EU 11 月 5 日警告过的 AI 渗透测试框架，委员会没有证实。",
+        "amount_note": "多个内部应用停用约 10 天 · 未知有勒索要求 · EU Academy 用户的姓名和邮箱被拿走，人数未知",
+        "summary": "欧盟委员会 10 月 22 日发现这次攻击，10 月 26 日确认。Politico 报道后，发言人 Thomas Regnier 11 月 19 日说：“我们可以确认，这是用 AI 工具做的。”出于防护，委员会主动下线了几个应用，包括人事平台 Sysper 和医疗报销系统 MyPMO，翻译服务也受到影响。停摆持续十多天，Sysper 恢复后又宕了一次。委员会称没有发现影响员工的数据泄露证据。11 月 23 日 Regnier 证实，攻击者从委员会的在线学习平台 EU Academy 拿走了欧盟机构以外人员的姓名和邮箱，受影响人数、是否还有别的数据被拿走都还不清楚。委员会只在平台网站上发了公告，没有逐一通知用户，并已报告欧洲数据保护监督员。它没有点名工具和攻击者，并表示不知道有勒索要求。Politico 的消息源称用的是 ARTEX，即 CERT-EU 11 月 5 日警告过的 AI 渗透测试框架，委员会没有证实。",
         "takeaway_label": "为什么重要",
-        "takeaway": "这次是受害方本身、欧盟的执行机构公开确认用了 AI 工具，而不是安全公司推测。AI 工具具体做了什么、数据有没有被带走，目前都没有公开。",
+        "takeaway": "这次是受害方本身、欧盟的执行机构公开确认用了 AI 工具，而不是安全公司推测。AI 工具具体做了什么还没有公开，数据被拿走多少也还不清楚。",
         "steps": [
           "10 月 22 日发现攻击",
           "主动下线多个应用",
@@ -1586,6 +1586,11 @@
         {
           "name": "The Brussels Times",
           "url": "https://www.brusselstimes.com/2414026/european-commission-confirms-ai-assisted-cyberattack-on-internal-systems-tbtb",
+          "kind": "news"
+        },
+        {
+          "name": "The Register: personal data",
+          "url": "https://www.theregister.com/cyber-crime/2026/11/24/european-commission-confirms-personal-data-stolen-in-ai-assisted-cyberattack/5311834",
           "kind": "news"
         },
         {
@@ -1722,6 +1727,67 @@
         }
       ],
       "plate": "EPOCH_PROBE"
+    },
+    {
+      "id": "ch-ncsc-ai-agent-attacks-2026",
+      "occurred": null,
+      "disclosed": "2026-11-24",
+      "category": "breach",
+      "outcome": "no_funds",
+      "ai_evidence": "confirmed",
+      "usd_m": null,
+      "en": {
+        "short": "Switzerland: first AI-agent attacks",
+        "title": "Switzerland's cyber agency confirms its first attacks carried out with AI agents, including breaches at critical infrastructure operators",
+        "amount": "No loss disclosed",
+        "amount_note": "5 cases reported, 4 breached (director's figures) · 2 of 3 critical infrastructure targets breached · victims not named",
+        "summary": "On 24 November the National Cyber Security Centre (NCSC) said it had received its first reports of attacks on Swiss organisations carried out with the help of AI agents, against companies and critical infrastructure operators in at least two sectors. It said that in every case it knew of, the agents had compromised the victim's IT systems. The attackers used what the NCSC calls agentic offensive frameworks, AI agents that search for weaknesses, pick tools, judge the results and plan the next step, mostly exploiting default or easily guessed passwords and known vulnerabilities. In a broadcast interview two days later, NCSC director Florian Schütz gave the figures as five cases, four of them successful; three targeted critical infrastructure operators and two of those were breached, with no major disruption. Neither explains why the count changed from every case to four of five. The victims and attackers are not named. The NCSC cites ARTEX and CyberStrikeAI as examples of such tools, whose number online has almost doubled since October, not as the tools used in these cases.",
+        "takeaway_label": "Lesson",
+        "takeaway": "The agents mostly got in through weak passwords and known, unpatched flaws, so the advice is ordinary: fewer systems exposed to the internet, critical patches within 24 hours, MFA everywhere. What changed is the time defenders have to act.",
+        "steps": [
+          "Agents scan for exposed systems",
+          "Try weak passwords and known flaws",
+          "Switch methods when blocked",
+          "Compromise the victim's IT systems"
+        ],
+        "human_role": "Unknown who ran them. The NCSC describes agents that choose and run the attack steps themselves.",
+        "art_note": "Five reported cases; four broken into; the three on the left are critical infrastructure and two of them fell"
+      },
+      "zh": {
+        "short": "瑞士：首批 AI 智能体攻击",
+        "title": "瑞士网络安全中心证实首批 AI 智能体发起的攻击，有关键基础设施运营方被攻破",
+        "amount": "未披露损失",
+        "amount_note": "报告 5 起、4 起被攻破（中心主任的数字）· 3 个关键基础设施目标中 2 个被攻破 · 未点名受害方",
+        "summary": "11 月 24 日，瑞士国家网络安全中心（NCSC）称，首次收到借助 AI 智能体攻击瑞士机构的报告，受害方包括至少两个行业的企业和关键基础设施运营方。中心说，在它知道的所有案例里，智能体都攻破了受害方的 IT 系统。攻击者用的是中心所说的“智能体攻击框架”：AI 智能体自己找弱点、挑工具、判断结果、规划下一步，主要利用默认或容易猜到的密码和已知漏洞。两天后，中心主任 Florian Schütz 在电视采访里给出的数字是：共 5 起，4 起成功；其中 3 起针对关键基础设施运营方，2 起被攻破，没有造成重大中断。从“全部被攻破”到“5 起中 4 起”，公告和采访都没有解释。受害方和攻击者都没有点名。中心提到 ARTEX 和 CyberStrikeAI 只是举例说明这类工具，它们在网上的数量自 10 月以来几乎翻倍，并没有说这几起用的就是它们。",
+        "takeaway_label": "教训",
+        "takeaway": "智能体大多是靠弱密码和没打补丁的已知漏洞进去的，所以建议都很平常：少暴露在公网的系统，严重补丁 24 小时内打上，全部启用多因素认证。变的是防守方能反应的时间。",
+        "steps": [
+          "智能体扫描暴露在公网的系统",
+          "试弱密码和已知漏洞",
+          "被挡住就换方法",
+          "攻破受害方 IT 系统"
+        ],
+        "human_role": "不知道是谁操作的。中心描述的是由智能体自己选择和执行攻击步骤。",
+        "art_note": "报告的 5 起；4 起被攻破；左边 3 个是关键基础设施，其中 2 个失守"
+      },
+      "sources": [
+        {
+          "name": "Swiss NCSC",
+          "url": "https://www.bacs.admin.ch/en/26-ki-agenten-1-en",
+          "kind": "official"
+        },
+        {
+          "name": "The Hacker News",
+          "url": "https://thehackernews.com/2026/11/switzerland-confirms-ai-assisted.html",
+          "kind": "news"
+        },
+        {
+          "name": "The Next Web",
+          "url": "https://thenextweb.com/news/switzerland-ai-agent-cyberattacks-critical-infrastructure",
+          "kind": "news"
+        }
+      ],
+      "plate": "NCSC_CH"
     }
   ]
 }

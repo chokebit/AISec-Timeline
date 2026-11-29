@@ -547,6 +547,28 @@
         if (i % 5 === 0) line(c, [[x, y], [352, 120 + (i * 7) % 90]], "rgba(255,106,69,.4)", 1, 0);
         dot(c, x, y, 3.2, i % 5 ? ICE : RED, 8);
       }
+    },
+    /* 报告的 5 起，4 起被攻破；左边 3 个是关键基础设施，其中 2 个失守，青色那个守住了 */
+    "ch-ncsc-ai-agent-attacks-2026": function (c) {
+      var i, hx = 240, hy = 66;
+      for (i = 0; i < 6; i++) {
+        var a = i * 1.0472;
+        line(c, [[hx, hy], [hx + Math.cos(a) * 26, hy + Math.sin(a) * 26]], "rgba(169,180,255,.5)", 1.2, 0);
+        dot(c, hx + Math.cos(a) * 26, hy + Math.sin(a) * 26, 4.5, ICE, 10);
+      }
+      dot(c, hx, hy, 10, ICE, 22);
+      line(c, [[38, 278], [272, 278]], AMB, 2, 8);
+      for (i = 0; i < 5; i++) {
+        var x = 40 + i * 84, ok = i === 2, col = ok ? TEAL : RED;
+        line(c, [[hx, hy + 30], [x + 32, 168]], ok ? "rgba(79,232,189,.4)" : "rgba(255,106,69,.45)", 1.2, 4);
+        box(c, x, 172, 64, 84, col, 2.2, 6, 14);
+        fill(c, x, 172, 64, 10, i < 3 ? "rgba(255,176,74,.6)" : "rgba(255,233,199,.2)");
+        if (ok) ring(c, x + 32, 216, 12, TEAL, 2.4, 12);
+        else {
+          line(c, [[x + 20, 204], [x + 44, 228]], RED, 2.4, 8);
+          line(c, [[x + 44, 204], [x + 20, 228]], RED, 2.4, 8);
+        }
+      }
     }
   };
 
