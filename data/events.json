@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-29",
+  "updated": "2026-12-02",
   "fx_note": {
     "en": "USD figures are approximate. They use the figure in the cited source where one is given; otherwise EUR is converted at about 1.13 and HKD at about 7.85 USD. Original currency is always shown.",
     "zh": "美元数字均为约数：来源给了美元就用来源的；没给的，欧元按约 1.13、港币按约 7.85 换算。原币金额始终保留。"
@@ -1788,6 +1788,123 @@
         }
       ],
       "plate": "NCSC_CH"
+    },
+    {
+      "id": "uk-dwp-ai-attack-2026",
+      "occurred": null,
+      "disclosed": "2026-11-27",
+      "category": "breach",
+      "outcome": "no_funds",
+      "ai_evidence": "assessed",
+      "usd_m": null,
+      "en": {
+        "short": "UK: pensions department",
+        "title": "UK government says an attack on its welfare and pensions department was \"enabled by AI tools\"",
+        "amount": "No loss disclosed",
+        "amount_note": "Public-facing services taken offline · no evidence of personal data loss so far · payments continued",
+        "summary": "The Department for Work and Pensions, which runs welfare, pensions and child maintenance, detected the attack on 26 November and took public-facing services offline to avoid exposing citizens' personal data. The government announced the incident on 27 November; the National Cyber Security Centre and the Government Cyber Coordination Centre are investigating and the Information Commissioner was notified. Secretary Pat McFadden said: \"As the Prime Minister has confirmed this afternoon, we believe that this was a deliberate and malicious attack enabled by AI tools.\" How the attackers got in and who they are is unknown. An update on 29 November said no evidence of customer data loss had been found so far. Some users could not reach accounts or submit claims for several days, and the department moved 1,400 staff to phone lines; it says regular benefit and pension payments continued and the disruption was unrelated to the attack itself.",
+        "takeaway_label": "Why it matters",
+        "takeaway": "The government says \"we believe\", not that AI use is established, and gives no detail of what the tools did, so the evidence grade stays at assessed. It came days after the European Commission and Switzerland reported similar attacks.",
+        "steps": [
+          "Attack detected on 26 November",
+          "Public-facing services taken offline",
+          "Investigation by NCSC and GCCC",
+          "Government says it believes AI tools were used"
+        ],
+        "human_role": "Unknown who ran it or how they got in.",
+        "art_note": "A row of public service windows goes dark; the payment line below keeps running"
+      },
+      "zh": {
+        "short": "英国：工作与养老金部",
+        "title": "英国政府称，福利和养老金部门遭到的攻击“借助了 AI 工具”",
+        "amount": "未披露损失",
+        "amount_note": "对外服务下线 · 目前没发现个人数据丢失 · 养老金和福利照常发放",
+        "summary": "负责福利、养老金和子女抚养费的英国工作与养老金部（DWP）11 月 26 日发现攻击，为避免公民个人数据外泄，下线了对外服务。政府 11 月 27 日公布事件，国家网络安全中心和政府网络协调中心在调查，信息专员办公室已收到通报。大臣 Pat McFadden 说：“正如首相今天下午证实的，我们认为这是一次借助 AI 工具的蓄意恶意攻击。”攻击者怎么进来的、是谁，都不清楚。11 月 29 日的通报说，目前没有发现客户数据丢失。此后几天，部分用户登不上账户、提交不了申请，该部门把 1,400 名员工调去接电话；它称常规福利和养老金照常发放，服务中断与攻击本身无关。",
+        "takeaway_label": "为什么重要",
+        "takeaway": "政府说的是“我们认为”，没有坐实用了 AI，也没说 AI 工具做了什么，所以证据等级定为 assessed。这是在欧盟委员会、瑞士之后几天又一个公开说遭 AI 攻击的政府部门。",
+        "steps": [
+          "11 月 26 日发现攻击",
+          "下线对外服务",
+          "国家网络安全中心等调查",
+          "政府称认为借助了 AI 工具"
+        ],
+        "human_role": "不知道是谁、怎么进来的。",
+        "art_note": "一排公共服务窗口熄灭；下面的发放线照常在走"
+      },
+      "sources": [
+        {
+          "name": "BleepingComputer",
+          "url": "https://www.bleepingcomputer.com/news/security/uk-probes-suspected-ai-powered-cyberattack-on-pensions-department/",
+          "kind": "news"
+        },
+        {
+          "name": "The Register",
+          "url": "https://www.theregister.com/security/2026/12/01/canada-joins-uk-european-commission-fesses-up-to-being-pwned-by-ai-enabled-attackers/5313677",
+          "kind": "news"
+        }
+      ],
+      "plate": "DWP"
+    },
+    {
+      "id": "ca-nexcol-ai-attack-2026",
+      "occurred": "2026-11-25",
+      "disclosed": "2026-11-30",
+      "category": "breach",
+      "outcome": "no_funds",
+      "ai_evidence": "assessed",
+      "usd_m": null,
+      "en": {
+        "short": "Canada: export permit system",
+        "title": "Canada says attackers using AI-enabled tools breached its export permit system for firearms and military goods",
+        "amount": "No loss disclosed",
+        "amount_note": "NEXCOL offline 25 to 28 November · whether data was taken not stated · affected users being contacted",
+        "summary": "Global Affairs Canada detected unauthorized activity on 25 November in New Export Controls Online (NEXCOL), the portal exporters use to apply for and download permits, including import permits for firearms and certificates for controlled and military goods. It took the system offline and restored all services on 28 November. The government said that over the past several weeks it had \"detected unauthorized activity within its networks that appears to be the result of malicious cyber threat actors using AI-enabled tools\", and that it may take other public services offline while it patches. Foreign Minister Anita Anand said on 30 November that she had directed officials to contact affected users. The government has not said whether data was taken, which other systems were involved, or who the attackers were.",
+        "takeaway_label": "Why it matters",
+        "takeaway": "\"Appears to be\" is an official judgement, not an established finding, and no detail of the AI's role has been given. The government also says the techniques and flaws involved are mostly well known; AI lets attackers use them faster.",
+        "steps": [
+          "Unauthorized activity detected on 25 November",
+          "NEXCOL taken offline",
+          "Services restored on 28 November",
+          "Government links it to AI-enabled tools"
+        ],
+        "human_role": "Unknown who ran it. The government names no group.",
+        "art_note": "A permit portal with a stack of documents goes offline for three days, then comes back"
+      },
+      "zh": {
+        "short": "加拿大：出口许可系统",
+        "title": "加拿大称攻击者借助 AI 工具，攻破了枪支和军品的出口许可系统",
+        "amount": "未披露损失",
+        "amount_note": "NEXCOL 11 月 25 日至 28 日下线 · 未说是否有数据被拿走 · 正在联系受影响用户",
+        "summary": "加拿大全球事务部 11 月 25 日在“新出口管制在线”（NEXCOL）系统里发现未经授权的活动。出口商用这个门户申请、下载许可，包括枪支进口许可和受控物品、军品证书。系统随即下线，11 月 28 日全部恢复。政府称，过去几周在其网络内“发现了未经授权的活动，看起来是恶意网络攻击者使用 AI 工具造成的”，并表示打补丁期间可能还会下线其他公共服务。外交部长 Anita Anand 11 月 30 日说，已指示官员联系受影响用户。政府没有说是否有数据被拿走、还涉及哪些系统，也没有点名攻击者。",
+        "takeaway_label": "为什么重要",
+        "takeaway": "“看起来是”是官方判断，不是坐实的结论，AI 具体起了什么作用也没有公开。政府还说，涉及的手法和漏洞大多是已知的，AI 让攻击者用得更快。",
+        "steps": [
+          "11 月 25 日发现未授权活动",
+          "NEXCOL 下线",
+          "11 月 28 日恢复服务",
+          "政府称与 AI 工具有关"
+        ],
+        "human_role": "不知道是谁操作的，政府没有点名。",
+        "art_note": "一个装着许可文件的门户下线三天，又恢复"
+      },
+      "sources": [
+        {
+          "name": "BleepingComputer",
+          "url": "https://www.bleepingcomputer.com/news/security/canada-says-ai-driven-attack-breached-its-export-permit-system/",
+          "kind": "news"
+        },
+        {
+          "name": "The Register",
+          "url": "https://www.theregister.com/security/2026/12/01/canada-joins-uk-european-commission-fesses-up-to-being-pwned-by-ai-enabled-attackers/5313677",
+          "kind": "news"
+        },
+        {
+          "name": "The Hacker News",
+          "url": "https://thehackernews.com/2026/12/hackers-breach-canadas-military-export.html",
+          "kind": "news"
+        }
+      ],
+      "plate": "NEXCOL"
     }
   ]
 }
